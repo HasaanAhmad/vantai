@@ -5,10 +5,10 @@
   "main": "dist/server.js",
   "type": "module",
   "scripts": {
-    "build": "prisma generate && node esbuild.config.mjs",
+    "build": "node init && prisma generate && node esbuild.config.mjs",
     "postinstall": "prisma generate",
-    "start": "node dist/server.js",
-    "dev": "tsx watch src/server.ts",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
     "typecheck": "tsc --noEmit",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
